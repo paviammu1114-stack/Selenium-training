@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="97.495" tests="7" skipped="0" failures="0" errors="0">
+<testcase classname="Validate Facebook login" name="Validate login with valid username and invalid password" time="19.319">
+<system-out><![CDATA[
+Given I launch the chrome browser and maximize window.......................passed
+And I open the Facebook URL.................................................passed
+When I enter valid username in email field..................................passed
+And I enter invalid password in password field..............................passed
+And I click the login button................................................passed
+Then I should verify navigation to the home page or not.....................passed
+Then I close the browser....................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Validate Facebook login" name="To validate the positive and negative combination of login functionality - #1.1" time="14.954">
+<system-out><![CDATA[
+Given I launch the chrome browser and maximize window.......................passed
+When User has to hit the facebook url.......................................passed
+And User has to pass the data "steveharrington@gmail.com" in email feild....passed
+And User has to pass the data "nancy" in password field.....................passed
+And User has to click login button..........................................passed
+Then User has to close the browser..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Validate Facebook login" name="To validate the positive and negative combination of login functionality - #1.2" time="13.904">
+<system-out><![CDATA[
+Given I launch the chrome browser and maximize window.......................passed
+When User has to hit the facebook url.......................................passed
+And User has to pass the data "damonsalvator@gmail.com" in email feild......passed
+And User has to pass the data "elena" in password field.....................passed
+And User has to click login button..........................................passed
+Then User has to close the browser..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Validate Facebook login" name="To validate the positive and negative combination of login functionality - #1.3" time="13.083">
+<system-out><![CDATA[
+Given I launch the chrome browser and maximize window.......................passed
+When User has to hit the facebook url.......................................passed
+And User has to pass the data "stefensalvator@gamil.com" in email feild.....passed
+And User has to pass the data "katherine" in password field.................passed
+And User has to click login button..........................................passed
+Then User has to close the browser..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Validate Facebook login" name="To validate the positive and negative combination of login functionality - #1.4" time="15.611">
+<system-out><![CDATA[
+Given I launch the chrome browser and maximize window.......................passed
+When User has to hit the facebook url.......................................passed
+And User has to pass the data "niklause@gmail.com" in email feild...........passed
+And User has to pass the data "karoline" in password field..................passed
+And User has to click login button..........................................passed
+Then User has to close the browser..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Validate Facebook login" name="To validate the positive and negative combination of login functionality - #1.5" time="10.658">
+<system-out><![CDATA[
+Given I launch the chrome browser and maximize window.......................passed
+When User has to hit the facebook url.......................................passed
+And User has to pass the data "bonnie@gmail.com" in email feild.............passed
+And User has to pass the data "Enzo" in password field......................passed
+And User has to click login button..........................................passed
+Then User has to close the browser..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Validate Facebook login" name="To validate the positive and negative combination of login functionality - #1.6" time="8.937">
+<system-out><![CDATA[
+Given I launch the chrome browser and maximize window.......................passed
+When User has to hit the facebook url.......................................passed
+And User has to pass the data "joe@gmail.com" in email feild................passed
+And User has to pass the data "lovequine" in password field.................passed
+And User has to click login button..........................................passed
+Then User has to close the browser..........................................passed
+]]></system-out>
+</testcase>
+</testsuite>
